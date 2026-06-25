@@ -59,7 +59,7 @@ Screens are also managed by the `GuildManagerApp.kt` file, and use an enum store
 
 ## Design (wireframes)
 
-*duplicated from [[03. Screens and User Flow]]
+*duplicated from [[03. Screens and User Flow]]*
 
 ### Screen 1: Start Screen
 

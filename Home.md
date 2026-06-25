@@ -3,7 +3,6 @@
 Welcome to the Guild Manager project wiki.
 
 ## Pages
-```markdown
 - [[01. Project Overview]]
 - [[02. Gameplay Guide]]
 - [[03. Screens and User Flow]]
@@ -15,4 +14,3 @@ Welcome to the Guild Manager project wiki.
 - [[09. Changelog]]
 - [[10. Glossary]]
 - [[11. Future Work]]
-```

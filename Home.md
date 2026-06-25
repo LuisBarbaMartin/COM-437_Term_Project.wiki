@@ -3,14 +3,16 @@
 Welcome to the Guild Manager project wiki.
 
 ## Pages
+```markdown
 - [[01. Project Overview]]
-- [[Gameplay Guide]]
-- [[Screens and User Flow]]
-- [[Technical Architecture]]
-- [[Data and Persistence]]
-- [[Quest and Notification System]]
-- [[UI Components]]
-- [[Models and Static Data]]
-- [[Changelog]]
-- [[Glossary]]
-- [[Future Work]]
+- [[02. Gameplay Guide]]
+- [[03. Screens and User Flow]]
+- [[04. Technical Architecture]]
+- [[05. Data and Persistence]]
+- [[06. Quest and Notification System]]
+- [[07. UI Components]]
+- [[08. Models and Static Data]]
+- [[09. Changelog]]
+- [[10. Glossary]]
+- [[11. Future Work]]
+```

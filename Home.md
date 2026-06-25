@@ -57,319 +57,79 @@ Screens are also managed by the `GuildManagerApp.kt` file, and use an enum store
 - recruit new guild members
 - save and load local progress
 
-## Design (wireframes)
+## Design (screenshots)
 
 *duplicated from [[03. Screens and User Flow]]*
 
+The current screens below replace the original wireframes and show the implemented user interface. All screenshots are stored in the `images` folder.
+
 ### Screen 1: Start Screen
 
-```text
-+------------------------------------------------+
-|                                                |
-|                                                |
-|                                                |
-|                                                |
-|                  +----------+                  |
-|                  |  START   |                  |
-|                  +----------+                  |
-|                                                |
-|                                                |
-|                                                |
-|                                                |
-|                                                |
-|                                                |
-|                                                |
-|                                                |
-|                                                |
-|                                                |
-|                                                |
-|                                                |
-|                                                |
-|                                                |
-|                                                |
-|                                                |
-+------------------------------------------------+
-```
-The landing screen users will see when they first start the app. There will be artwork displayed here establishing the theme/lore of the app. <br>
+<img src="images/start_screen.png" alt="Start Screen" width="320">
+
+The landing screen is the first view users see when launching the app. It establishes the guild-management theme and provides the entry point into the game.
 
 ### Screen 2: Dashboard
-```
-+------------------------------------------------+
-| guild_name          fame: #        currency: # |
-+------------------------------------------------+
-| active_quest_focus_panel                       |
-|                                                |
-|                                                |
-|                                                |
-+------------------------------------------------+
-| roster                                         |
-|                                                |
-|                                                |
-|                                                |
-|                                                |
-|                                                |
-|                                                |
-|                                                |
-|                                                |
-|                                                |
-|                                                |
-|                                                |
-|                                                |
-+------------------------------------------------+
-| guild bank  |  members  |  quests  | recruit   |
-|                                                |
-|                                                |
-|                                                |
-|                                                |
-+------------------------------------------------+
-```
-This will be the first screen users will see after passing the Start Screen. <br>
-This screen will display the Guild name the user chose, as well as their total fame or fame level (to be determined), and their total currency. <br>
 
-A row of menu navigation tables are visible at the bottom of the screen, allowing the user to navigate the various panels required to use the app. <br>
+<img src="images/dashboard.png" alt="Dashboard" width="320">
 
+The Dashboard is the first screen users see after the Start Screen. It shows guild-level status, active progress, roster information, and bottom navigation for the main app sections.
+
+<img src="images/dashboard_with_quest_results_and_new_recruit.png" alt="Dashboard with quest results and new recruit" width="320">
+
+The Dashboard also surfaces important updates, such as completed quest results and newly recruited members, so players can quickly understand what changed since their last action.
 
 ### Screen 3: Guild Bank Tab
-```
-+------------------------------------------------+
-| guild_name          fame: #        currency: # |
-+------------------------------------------------+
-| guild_bank                                     |
-|                                                |
-| +--------------------------------------------+ |
-| |                                            | |
-| |       grid-based inventory system          | |
-| |       with organizable tabs                | |
-| |                                            | |
-| |       weapons | armor | items | misc       | |
-| |                                            | |
-| |                                            | |
-| |                                            | |
-| +--------------------------------------------+ |
-|                                                |
-|                                                |
-|                                                |
-|                                                |
-|                                                |
-|                                                |
-|                                                |
-|                                                |
-|                                                |
-|                                                |
-|                                                |
-+------------------------------------------------+
-| guild bank  |  members  |  quests  | recruit   |
-+------------------------------------------------+
-```
-The Guild Bank tab displays the guild inventory.  <br>
-Items will be shown in a grid layout and organized into categories such as weapons, armor, items, and miscellaneous items. <br>
+
+<img src="images/guildbank_inventory.png" alt="Guild Bank inventory" width="320">
+
+The Guild Bank displays the guild inventory as a grid of items. Players can review collected equipment and resources from this screen.
+
+<img src="images/guildbank_inventory_item_expanded.png" alt="Expanded Guild Bank inventory item" width="320">
+
+Tapping an inventory item expands its details so the player can inspect item stats and understand how it may help the guild.
 
 ### Screen 4: Members Tab
-```
-+------------------------------------------------+
-| guild_name          fame: #        currency: # |
-+------------------------------------------------+
-| members                                        |
-|                                                |
-| +--------------------------------------------+ |
-| |                                            | |
-| |   scrolling roster of recruited guild      | |
-| |   members                                  | |
-| |                                            | |
-| |   [ Member 1 ]                             | |
-| |   [ Member 2 ]                             | |
-| |   [ Member 3 ]                             | |
-| |                                            | |
-| |   tapping a member opens customization     | |
-| |                                            | |
-| |                                            | |
-| |                                            | |
-| +--------------------------------------------+ |
-|                                                |
-|                                                |
-|                                                |
-|                                                |
-|                                                |
-|                                                |
-|                                                |
-+------------------------------------------------+
-| guild bank  |  members  |  quests  | recruit   |
-+------------------------------------------------+
-```
-The Members tab allows the user to view all recruited guild members. Tapping a member opens their customization or detail panel. <br>
 
-#### Screen 4.1 Equipment
+<img src="images/guild_screen_roster.png" alt="Guild roster" width="320">
 
-The Equipment screen lets the player manage equipment for one selected guild member.
+The Members tab shows the recruited guild roster. Players can scroll through available members and review each member at a glance.
 
-```text
-+------------------------------------------------+
-| member equipment                               |
-| equipped items                                 |
-| available inventory                            |
-+------------------------------------------------+
-```
+<img src="images/guild_screen_roster_card_expanded.png" alt="Expanded guild roster member card" width="320">
+
+Tapping a member expands their card with additional details, including stats and member-specific information.
+
+<img src="images/guild_screen_roster_member_equip_screen.png" alt="Guild member equipment screen" width="320">
+
+The equipment screen lets the player manage gear for a selected guild member and compare available inventory against equipped items.
 
 ### Screen 5: Quests Tab
-```
-+------------------------------------------------+
-| guild_name          fame: #        currency: # |
-+------------------------------------------------+
-| quests                                         |
-|                                                |
-| +--------------------------------------------+ |
-| |                                            | |
-| |    scrolling list of available quests      | |
-| |                                            | |
-| |   [ Quest 1 ]                              | |
-| |   [ Quest 2 ]                              | |
-| |   [ Quest 3 ]                              | |
-| |                                            | |
-| |   tapping a quest expands details, stat    | |
-| |   requirements, rewards, and member slots  | |
-| |                                            | |
-| |                                            | |
-| |                                            | |
-| |                                            | |
-| +--------------------------------------------+ |
-|                                                |
-|                                                |
-|                                                |
-|                                                |
-|                                                |
-|                                                |
-|                                                |
-|                                                |
-|                                                |
 
-+------------------------------------------------+
-| guild bank  |  members  |  quests  | recruit   |
-+------------------------------------------------+
-```
-The Quests tab displays available quests. The user can review quest details, requirements, rewards, and assign guild members to quest slots.
+<img src="images/quest_screen.png" alt="Quest list" width="320">
 
-#### Screen 5.1: Quest Card
-```text
-+------------------------------------------------+
-| quests                                         |
-| [ quest card ]                                 |
-| [ quest details and party slots ]              |
-+------------------------------------------------+
-```
-Tapping a quest expands its details, rewards, and party assignment panel.
+The Quests tab displays available quests. The user can review quest options and choose a quest to inspect more closely.
 
+<img src="images/quest_screen_expanded.png" alt="Expanded quest details" width="320">
+
+Tapping a quest expands its details, requirements, rewards, and party assignment area.
+
+<img src="images/quest_screen_expanded_members_assigned.png" alt="Quest with members assigned" width="320">
+
+After selecting guild members, the quest card shows assigned members and prepares the quest for dispatch.
+
+<img src="images/quest_screen_quest_in_progress.png" alt="Quest in progress" width="320">
+
+Once dispatched, the quest moves into an in-progress state so the player can track active guild activity from the quest flow.
 
 ### Screen 6: Recruitment Tab
-```
-+------------------------------------------------+
-| guild_name          fame: #        currency: # |
-+------------------------------------------------+
-| recruitment                                    |
-|                                                |
-| +--------------------------------------------+ |
-| |                                            | |
-| |   as guild fame increases, more NPC        | |
-| |   applicants become available              | |
-| |                                            | |
-| |   [ Applicant 1 ]                          | |
-| |   [ Applicant 2 ]                          | |
-| |   [ Applicant 3 ]                          | |
-| |                                            | |
-| |   view stats, traits, and preferences      | |
-| |                                            | |
-| |   [ Accept ]                [ Decline ]    | |
-| |                                            | |
-| +--------------------------------------------+ |
-|                                                |
-|                                                |
-|                                                |
-|                                                |
-|                                                |
-|                                                |
-|                                                |
-+------------------------------------------------+
-| guild bank  |  members  |  quests  | recruit   |
-+------------------------------------------------+
-```
-The Recruitment tab allows the user to review NPC applicants and choose whether to accept or decline them. Recruiting members helps the guild grow and complete harder quests. <br>
 
-#### Screen 6.1 Recruitment Member Card
-```text
-+------------------------------------------------+
-| recruitment                                    |
-| [ recruit card ]                               |
-| [ hire action ]                                |
-+------------------------------------------------+
-```
-This "card" appears when a user taps on a potential recruit, expanding their display to show additional information.
+<img src="images/recruit_screen.png" alt="Recruitment screen" width="320">
 
+The Recruitment tab allows the user to review NPC applicants and decide whether to add them to the guild roster.
 
-### Screen 7: Member Selection/Dispatch Screen
-```
-+------------------------------------------------+
-| guild_name          fame: #        currency: # |
-+------------------------------------------------+
-| select member for quest                        |
-|                                                |
-| +--------------------------------------------+ |
-| |                                            | |
-| |   [ Member 1 ]                             | |
-| |   stats: STR #  INT #  AGI #  WIS #        | |
-| |                                            | |
-| |   [ Member 2 ]                             | |
-| |   stats: STR #  INT #  AGI #  WIS #        | |
-| |                                            | |
-| |   [ Member 3 ]                             | |
-| |   stats: STR #  INT #  AGI #  WIS #        | |
-| |                                            | |
-| |   [ Confirm Selection ]                    | |
-| |                                            | |
-| +--------------------------------------------+ |
-|                                                |
-|                                                |
-|                                                |
-|                                                |
-|                                                |
-|                                                |
-|                                                |
-+------------------------------------------------+
-| guild bank  |  members  |  quests  | recruit   |
-+------------------------------------------------+
-```
-The Member Selection screen appears when the user chooses a quest slot. It allows the user to select which guild member should be dispatched. <br>
+<img src="images/recruit_screen_expanded.png" alt="Expanded recruitment member card" width="320">
 
-### Screen 8: Member Customization Panel
-```
-+------------------------------------------------+
-| guild_name          fame: #        currency: # |
-+------------------------------------------------+
-| member details                                 |
-|                                                |
-| +--------------------------------------------+ |
-| | name: Member Name                          | |
-| | class/type: Member Class                   | |
-| | level: #                                   | |
-| |                                            | |
-| | stats:                                     | |
-| | STR: #                                     | |
-| | INT: #                                     | |
-| | AGI: #                                     | |
-| | WIS: #                                     | |
-| |                                            | |
-| | equipment:                                 | |
-| | weapon: item name                          | |
-| | armor: item name                           | |
-| | accessory: item name                       | |
-| |                                            | |
-| | [ Customize ]              [ Back ]        | |
-| |                                            | |
-| +--------------------------------------------+ |
-|                                                |
-+------------------------------------------------+
-| guild bank  |  members  |  quests  | recruit   |
-+------------------------------------------------+
-```
-The Member Customization panel displays information about a selected guild member, including stats, level, class, and equipment.
+Tapping a potential recruit expands the applicant card with additional information before the player accepts or declines them.
 
 ## User Flow
 

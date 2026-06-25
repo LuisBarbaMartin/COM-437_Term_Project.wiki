@@ -2,6 +2,8 @@
 
 Welcome to the Guild Manager project wiki.
 
+This wiki will include information from my original README.md, the updated README.md which includes a technical architecture overview as well as a Changelog, and finally, include edited material not included in either of the previous README.md files.
+
 ## Pages
 - [[01. Project Overview]]
 - [[02. Gameplay Guide]]

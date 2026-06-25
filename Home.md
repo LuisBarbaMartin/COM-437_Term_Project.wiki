@@ -18,3 +18,16 @@ Thank you to my friends in the industry who helped me with advice and guidance t
 - [[09. Changelog]]
 - [[10. Glossary]]
 - [[11. Future Work]]
+
+# Project Outline (for submission)
+## Project Description
+
+## Problem Addressing
+
+## Platform
+
+## Front/Back end support
+
+## Functionality
+
+## Design (wireframes)

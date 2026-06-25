@@ -3,7 +3,7 @@
 Welcome to the Guild Manager project wiki.
 
 ## Pages
-- [[Project Overview]]
+- [[01. Project Overview]]
 - [[Gameplay Guide]]
 - [[Screens and User Flow]]
 - [[Technical Architecture]]

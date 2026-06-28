@@ -8,19 +8,6 @@ This wiki will include information from my original README.md, the updated READM
 
 Thank you to my friends in the industry who helped me with advice and guidance throughout this project.
 
-## Pages
-- [[01. Project Overview]]
-- [[02. Gameplay Guide]]
-- [[03. Screens and User Flow]]
-- [[04. Technical Architecture]]
-- [[05. Data and Persistence]]
-- [[06. Quest and Notification System]]
-- [[07. UI Components]]
-- [[08. Models and Static Data]]
-- [[09. Changelog]]
-- [[10. Glossary]]
-- [[11. Future Work]]
-
 # Project Outline (for submission)
 ## Project Description
 The game mimics the daily actions of managing a guild: organizing members, dispatching quest parties, building notoriety, collecting items, and training members to become stronger.
@@ -62,8 +49,6 @@ Screens are also managed by the `GuildManagerApp.kt` file, and use an enum store
 - save and load local progress
 
 ## Design (screenshots)
-
-*duplicated from [[03. Screens and User Flow]]*
 
 The current screens below replace the original wireframes and show the implemented user interface. All screenshots are stored in the `images` folder.
 

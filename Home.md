@@ -1,6 +1,8 @@
 # Guild Manager Wiki
 
-Welcome to the Guild Manager project wiki.
+*Only the Home page is created for the COM-437 Term Project Submission. All content related to the Outline is contained here on this page. The rest of the Wiki is "extra", and was created for future development of the app post-course completion.*
+
+# Welcome to the Guild Manager project wiki.
 
 This wiki will include information from my original README.md, the updated README.md which includes a technical architecture overview as well as a Changelog, and finally, include edited material not included in either of the previous README.md files.
 
@@ -27,7 +29,7 @@ The game mimics the daily actions of managing a guild: organizing members, dispa
 The project is designed for players who still enjoy game worlds and RPG progression but may not have time or energy for long play sessions. The goal is to create a casual experience that feels inspired by MMORPG guild management without requiring constant attention.
 
 ## Platform
-The app is built for Android using Kotlin, the Android SDK, and Jetpack Compose. The course is based on Android mobile development, so Android is the primary platform for development, testing, and deployment.
+The app is built for Android using Kotlin. The course is based on Android mobile development, so Android is the primary platform for development, testing, and deployment.
 
 ## Front/Back end support
 This app uses Jetpack Compose instead of Java Fragments for the front end. 
@@ -36,9 +38,11 @@ The front end is contained within 2 folders:
 - components
 - screens
 
+The back end is currently supported with static data being held in kotlin files, SQLite and a combination of the `GameManager.kt` and `SaveManager.kt` to manage persistence and data during runtime.
+
 ### Components
 
-The Components folder holds one-time-use and resusable screen components that the app uses to draw screens. For example, `TopStatusBar.kt` pulls and displays the Guild Name, Gold, Fame, as well as holding a place for the Sidebar menu at the top left.
+The Components folder holds one-time-use and reusable screen components that the app uses to draw screens. For example, `TopStatusBar.kt` pulls and displays the Guild Name, Gold, Fame, as well as holding a place for the Sidebar menu at the top left.
 
 ### Screens
 This is where all the screens are laid out via `@Composable` functions, replacing XML files and Fragments. Jetpack Composes uses these functions to 

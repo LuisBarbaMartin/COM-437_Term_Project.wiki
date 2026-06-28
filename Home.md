@@ -1,7 +1,5 @@
 # Guild Manager Wiki
 
-*Only the Home page is created for the COM-437 Term Project Submission. All content related to the Outline is contained here on this page. The rest of the Wiki is "extra", and was created for future development of the app post-course completion.*
-
 # Welcome to the Guild Manager project wiki.
 
 This wiki will include information from my original README.md, the updated README.md which includes a technical architecture overview as well as a Changelog, and finally, include edited material not included in either of the previous README.md files.
